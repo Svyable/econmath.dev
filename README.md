@@ -4,8 +4,10 @@ An independent interface concept by Svyable, inspired by [MathEconLib](https://m
 
 ## Experience
 
-- Six interactive economics experiments: optimal pricing, matching pennies, bounded exclusion, posted-price incentive compatibility, linear consumer demand and two-observation revealed preference.
-- Eight searchable topic guides linked to original MathEconLib resources.
+- Eight interactive economics experiments: optimal pricing, matching pennies, bounded exclusion, posted-price incentive compatibility, linear consumer demand two-observation revealed preference, Cournot competition and first-and-second-pay auctions.
+- Ten searchable topic guides linked to original MathEconLib resources.
+- Shareable links preserve model parameters.
+- 235 selected named declarations from 10 upstream source files at commit 6795adb2db3a, searchable by topic, signature and kind with direct source-line links.
 - A beginner-to-research learning pathway and a copyable illustrative Lean starter.
 - Responsive, accessible static interface with zero external runtime dependencies, accounts, APIs or build steps.
 

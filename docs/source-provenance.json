@@ -1,0 +1,58 @@
+{
+  "upstream": "https://github.com/matheconlib/matheconlib",
+  "commit": "6795adb2db3a7ee7295d4c6481c13b06a95d4527",
+  "method": "Line-oriented extraction of named theorem, lemma, def and abbrev declarations from selected modules. Signatures are shortened display previews; not a Lean parser or complete index.",
+  "modules": [
+    {
+      "path": "MathEconLib/ValueDistribution/UniformPricing.lean",
+      "topic": "Pricing",
+      "count": 16
+    },
+    {
+      "path": "MathEconLibExamples/GameTheory/MatchingPennies.lean",
+      "topic": "Game theory",
+      "count": 17
+    },
+    {
+      "path": "MathEconLibExamples/Econometrics/BoundedExclusion.lean",
+      "topic": "Econometrics",
+      "count": 49
+    },
+    {
+      "path": "MathEconLib/SingleParameter/PostedPrice.lean",
+      "topic": "Mechanism design",
+      "count": 12
+    },
+    {
+      "path": "MathEconLibExamples/GeneralEquilibrium/PureExchange/Linear.lean",
+      "topic": "General equilibrium",
+      "count": 12
+    },
+    {
+      "path": "MathEconLib/RevealedPreference/WGARP/Pairwise.lean",
+      "topic": "Revealed preference",
+      "count": 8
+    },
+    {
+      "path": "MathEconLib/Competition/Cournot/Linear.lean",
+      "topic": "Competition",
+      "count": 10
+    },
+    {
+      "path": "MathEconLib/Mechanism/Auctions/FirstAndSecondPay.lean",
+      "topic": "Auctions",
+      "count": 45
+    },
+    {
+      "path": "MathEconLib/Matching/Classical/Marriage/DeferredAcceptanceComputable.lean",
+      "topic": "Matching",
+      "count": 59
+    },
+    {
+      "path": "MathEconLib/RevealedPreference/Afriat.lean",
+      "topic": "Revealed preference",
+      "count": 7
+    }
+  ],
+  "count": 235
+}

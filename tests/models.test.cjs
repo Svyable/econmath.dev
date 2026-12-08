@@ -39,8 +39,8 @@ test('revealed preference strict and tied affordability',()=>{
   assert.equal(metric('revealed',{a:.5,b:1.5},2),'No');
 });
 test('all model domains and metrics at parameter boundaries',()=>{
-  assert.equal(Object.keys(models).length,6);
-  assert.equal(topics.length,8);
+  assert.equal(Object.keys(models).length,8);
+  assert.equal(topics.length,10);
   for(const m of Object.values(models)){
     for(const t of [0,.5,1]){
       const v=Object.fromEntries(m.controls.map(([key,label,min,max])=>[key,min+(max-min)*t]));
@@ -50,3 +50,6 @@ test('all model domains and metrics at parameter boundaries',()=>{
     }
   }
 });
+
+test('Cournot equilibrium and exact payoff gap',()=>{assert.equal(metric('cournot',{n:3,a:12,k:0,x:3},3),'0');assert.equal(metric('cournot',{n:3,a:12,k:0,x:5},3),'4');});
+test('first-and-second-pay allocation and tie conventions',()=>{assert.equal(metric('auction',{v:8,x:4,y:6},0),'-4');assert.equal(metric('auction',{v:8,x:4,y:6},1),'10');assert.equal(metric('auction',{v:8,x:4,y:4},1),'0');assert.equal(metric('auction',{v:8,x:4,y:4},2),'None');});
